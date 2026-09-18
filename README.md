@@ -1,3 +1,7 @@
-## Welcome to my Astro repository! 
-I am an aspiring astrophysicist with a passion for exploring the mysteries of the universe through data analysis and coding. 
-This repository serves as a showcase of my research in photometry, as well as various coding projects related to astrophysics.
+# Hi, I'm Obada
+
+I'm a Physics M.Sc. graduate with a background in computational physics, scientific programming, and data analysis.
+
+My work has involved developing Python-based numerical analysis tools, automating scientific workflows on HPC systems, processing observational and simulation data, and applying statistical and machine-learning methods to research problems.
+
+I'm currently interested in scientific computing, data science, and data analysis roles.
