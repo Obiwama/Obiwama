@@ -28,7 +28,7 @@ Exploratory analysis of US medical insurance costs, examining regional differenc
 
 ## Technical Skills
 
-- **Programming:** Python, MATLAB, Bash, R
+- **Programming:** Python, MATLAB, Bash, R, SQL, PowerBI, Excel, Jupyter
 - **Scientific Computing:** NumPy, SciPy, Astropy, Matplotlib
 - **Data Analysis:** Pandas, statistical analysis, data visualization, machine learning
 - **Computing:** Linux, Git, high-performance computing (HPC)
